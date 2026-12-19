@@ -1,0 +1,23 @@
+SYSTEM HEALTH SUMMARY
+
+Host: callianeira
+Valid snapshots: 1
+Period: 2026-10-19T15:12:50Z to 2026-10-19T15:12:50Z
+Thresholds: Unchanged
+Metric        Valid      Min   Average      Max   Warn Unknown N/C
+RAM %             1    22.38     22.38    22.38      0       0   0
+Swap %            1     0.00      0.00     0.00      0       0   0
+Root disk %       1     9.00      9.00     9.00      0       0   0
+Inodes %          1     5.00      5.00     5.00      0       0   0
+Load 1 min        1     1.12      1.12     1.12      0       0   0
+
+Maximum timestamps:
+RAM %: 2026-10-19T15:12:50Z
+Swap %: 2026-10-19T15:12:50Z
+Root disk %: 2026-10-19T15:12:50Z
+Inodes %: 2026-10-19T15:12:50Z
+Load 1 min: 2026-10-19T15:12:50Z
+
+Overall snapshot states: OK=1 WARNING=0 UNKNOWN=0
+Latest valid values: RAM=22.38%, Swap=0.00%, Disk=9.00%, Inodes=5.00%, Load1=1.12
+Skipped invalid files: 1

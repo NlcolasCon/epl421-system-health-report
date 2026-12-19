@@ -1,0 +1,17 @@
+SYSTEM HEALTH REPORT
+Time: 2026-10-19T15:12:50Z
+Host: callianeira
+OS: rocky 10.2
+Uptime: 24 days, 06:21:23
+Scope: System information visible to this process
+
+Metric               Value        Warning threshold         Status
+RAM usage            22.38%       80.00%                    OK
+Swap usage           0.00%        50.00%                    OK
+Root disk            9.00%        85.00%                    OK
+Root inodes          5.00%        90.00%                    OK
+Load 1 min           1.12         2.00                      OK
+
+Load averages: 1.12 / 0.97 / 0.87
+Overall status: OK
+Snapshot: snapshot-20261019T151250Z-45981.tsv
